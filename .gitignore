@@ -1,0 +1,16 @@
+# Rust / Cargo
+target
+
+# Bevy-specific files
+.bevy/
+*.wasm
+*.wasm.d
+*.bin
+*.shaders
+*.spvasm
+*.res
+*.spdc
+
+# OS files (macOS/Windows)
+.DS_Store
+Thumbs.db
