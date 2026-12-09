@@ -10,6 +10,9 @@ pub fn sprite_index(&self, name: &str) -> Options<usize> {
 ```
 
 **What is does:**
+This iterates over the array and calls the function pointer (Rust lambda) as |sprite| sprites.name == name. This lambda is the argument for the position function and it just returns the sprite that matches.
+.positon and .iter is where it gets where.
+Iter seems to be handling the return value of position and aparently position runs the actual for loop on the lambda.
 
 **Why use it:**
 
